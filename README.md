@@ -1,6 +1,6 @@
 <div align="center">
 
-# Kabirul Islam — Full-Stack Django Developer
+# Kabirul Islam — Full-Stack Python-Django Developer
 
 **Identity systems · HR platforms · Real-time apps — built solo, shipped end to end.**
 
