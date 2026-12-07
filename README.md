@@ -1,12 +1,18 @@
 <div align="center">
 
-# Kabirul Islam — Full-Stack Django Developer
+# Kabirul Islam — Full-Stack Python-Django Developer
 
 **Identity systems · HR platforms · Real-time apps — built solo, shipped end to end.**
 
-[**🌐 Live Portfolio**](https://kabi606.github.io/) · [LinkedIn](https://www.linkedin.com/in/md-kabirul-islam-priyo-7ab1b7140/) · [X](https://x.com/kabi606) · [Facebook](https://www.facebook.com/kabikhan.priyo/) · [Instagram](https://www.instagram.com/kabi_khan/)
+[**🌐 Live Demo**](https://kabi606.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/md-kabirul-islam-priyo-7ab1b7140/) · [X](https://x.com/kabi606) · [Facebook](https://www.facebook.com/kabikhan.priyo/) · [Instagram](https://www.instagram.com/kabi_khan/)
 
-[![Portfolio preview](assets/preview.jpg)](https://kabi606.github.io/)
+<a href="https://kabi606.github.io/Portfolio/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20VIEW%20LIVE%20SITE-kabi606.github.io%2FPortfolio-4f46e5?style=for-the-badge" alt="View live site"></a>
+
+<br><br>
+
+[![Portfolio preview](assets/preview.jpg)](https://kabi606.github.io/Portfolio/)
+
+<sub>Click the image or the button above to open the live site.</sub>
 
 </div>
 
@@ -29,8 +35,8 @@ HTML5 · CSS3 · Vanilla JavaScript · Three.js · GSAP · Google Fonts
 ## Run locally
 
 ```bash
-git clone https://github.com/Kabi606/Kabi606.github.io.git
-cd Kabi606.github.io
+git clone https://github.com/Kabi606/Portfolio.git
+cd Portfolio
 python -m http.server 8000   # open http://localhost:8000
 ```
 
