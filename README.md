@@ -1,0 +1,41 @@
+<div align="center">
+
+# Kabirul Islam — Full-Stack Django Developer
+
+**Identity systems · HR platforms · Real-time apps — built solo, shipped end to end.**
+
+[**🌐 Live Portfolio**](https://kabi606.github.io/) · [LinkedIn](https://www.linkedin.com/in/md-kabirul-islam-priyo-7ab1b7140/) · [X](https://x.com/kabi606) · [Facebook](https://www.facebook.com/kabikhan.priyo/) · [Instagram](https://www.instagram.com/kabi_khan/)
+
+[![Portfolio preview](assets/preview.jpg)](https://kabi606.github.io/)
+
+</div>
+
+## About
+
+Personal portfolio of **Kabirul Islam**, a full-stack developer specialising in Django. It presents production work across authentication and identity (OAuth 2.0, OIDC, SAML 2.0, MFA, RBAC), employee-management platforms, multi-tenant project tools and real-time applications.
+
+Open to freelance and full-time Django projects.
+
+## Highlights
+
+- Responsive, single-page design with light and dark themes
+- Animated hero, skills grid and project case studies
+- Static site: no build step, fast to load, free to host
+
+## Tech
+
+HTML5 · CSS3 · Vanilla JavaScript · Three.js · GSAP · Google Fonts
+
+## Run locally
+
+```bash
+git clone https://github.com/Kabi606/Kabi606.github.io.git
+cd Kabi606.github.io
+python -m http.server 8000   # open http://localhost:8000
+```
+
+## Contact
+
+📧 kabikhan18@gmail.com · 📞 01717293070
+
+© 2026 Kabirul Islam. All rights reserved.
